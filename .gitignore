@@ -3,6 +3,8 @@
 .env.*
 !.env.example
 .claude/settings.local.json
+# Personal project skills (they name the owner's machines)
+.claude/skills/
 
 # Python
 __pycache__/
