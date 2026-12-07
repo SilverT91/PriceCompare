@@ -38,6 +38,7 @@ The short form is in the README ("Run it on another machine with Docker").
 | `tools/deploy.ps1` | Packs the files git knows (uncommitted changes included, ignored files never), copies and unpacks them on the server, keeps `.env` there, optionally copies `.env` (`-CopyEnv`), runs the test stage (`-Test`), then `docker compose up -d --build`. |
 | `tools/stack.ps1` | Day-to-day: `status`, `logs`, `restart`, `stop`, `start`, `backup`, `tunnel`, `run -Script file.sh`. |
 | `.env.deploy` (git-ignored) | `PRICECOMPARE_DEPLOY=user@host`. |
+| `.claude/skills/` (git-ignored) | Optional personal skill for the assistant that runs this loop; kept inside the project, never in a global or parent folder. |
 
 ## Everyday use
 

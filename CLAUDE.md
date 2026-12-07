@@ -74,6 +74,18 @@ through the SSH tunnel (`powershell -File tools/stack.ps1 tunnel`; details in `d
 - On Windows, never put a path with backslashes inside code passed through a shell command; use
   forward slashes and the file-editing tools.
 
+## Where things are kept
+
+- **Everything about this project stays inside this folder** (or in git-ignored files in it, or in
+  the scratchpad for throwaway work). Never create or change files in the parent folder that holds
+  the project checkouts, nor in other projects' folders: no hand-off notes, scripts or reports next
+  to the checkout.
+- **Personal skills for this project** live in `.claude/skills/` here, which git ignores, because
+  they name the owner's machines. The deploy skill is `.claude/skills/pricecompare-stack/`; it loads
+  only in sessions opened in this folder. Do not move it back to the global skills folder.
+- Git-ignored local files: `.env` (keys), `.env.deploy` (deploy target), `.claude/skills/`,
+  `.claude/settings.local.json`.
+
 ## Git
 
 - Commit and push finished work without asking first (the owner's standing permission since
